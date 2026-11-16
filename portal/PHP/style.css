@@ -59,8 +59,9 @@ nav{
   border-radius:var(--radio);
   box-shadow:var(--sombra);
 }
-nav::before{
-  content:"♠ Punt de Joc";
+nav .logo{
+  cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;
   font-weight:700;
   font-size:1.15rem;
   margin-right:auto;
@@ -70,6 +71,11 @@ nav::before{
   border:var(--linea);
   border-radius:8px;
   transform:rotate(-2deg);
+}
+nav .logo:hover{
+  transform:rotate(2deg) scale(1.08);
+  background:var(--rosa,var(--verde));
+  box-shadow:var(--sombra-peque);
 }
 nav a{
   color:var(--tinta);

@@ -16,6 +16,7 @@ function h(string $text): string { return htmlspecialchars($text, ENT_QUOTES, 'U
 </head>
 <body>
 <nav>
+<a class="logo" href="../../index.html">♠ Punt de Joc</a>
 <a href="../../index.html">Inicio</a>
 <a href="../activitats.html">Actividades</a>
 <a href="../torneig.html">Torneo</a>
