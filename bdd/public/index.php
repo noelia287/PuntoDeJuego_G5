@@ -26,6 +26,7 @@ try {
 <a href="/portal/torneig.html">Torneo</a>
 <a href="/portal/PHP/index.php">Actividades Dinamico</a>
 <a href="/bdd/" aria-current="page">Base de datos</a>
+<a href="http://127.0.0.1:8080/tornejos/">Gestión de torneos</a>
 </nav>
 <main>
 <h1>Punto de Juego</h1>

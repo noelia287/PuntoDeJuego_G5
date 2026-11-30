@@ -21,6 +21,7 @@ function h(string $text): string { return htmlspecialchars($text, ENT_QUOTES, 'U
 <a href="../torneig.html">Torneo</a>
 <a href="index.php" aria-current="page">Actividades Dinamico</a>
 <a href="/bdd/">Base de datos</a>
+<a href="http://127.0.0.1:8080/tornejos/">Gestión de torneos</a>
 </nav>
 <main>
 <h1>Actividades de Punto de Juego</h1>
