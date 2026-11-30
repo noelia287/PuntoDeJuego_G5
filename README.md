@@ -20,6 +20,16 @@ Los datos son **ficticios de demostración**. Práctica de DAW2 · M08 · AEA2.
 - Aaron
 - Noelia Gonzalez
 
+## Evidencias individuales
+
+Cada integrante documenta su despliegue en su propia carpeta dentro de `documentacion/evidencias/`.
+
+| Integrante | Carpeta | Encargos |
+|---|---|---|
+| Noelia Gonzalez | [documentacion/evidencias/noelia/](documentacion/evidencias/noelia/) | [1](documentacion/evidencias/noelia/encargo-1-estatica.md) · [2](documentacion/evidencias/noelia/encargo-2-php.md) · [3](documentacion/evidencias/noelia/encargo-3-mariadb.md) · [4](documentacion/evidencias/noelia/encargo-4-java.md) · [5](documentacion/evidencias/noelia/encargo-5-contenedores.md) · [Uso de IA](documentacion/evidencias/noelia/uso-ia.md) |
+| Marc Cirio | `documentacion/evidencias/marc/` | Pendiente de añadir |
+| Aaron | `documentacion/evidencias/aaron/` | Pendiente de añadir |
+
 ## Arquitectura
 
 ```
@@ -62,12 +72,10 @@ PHP y Java son aplicaciones independientes, cada una con su propio diseño, que 
 ├── api-js/                     # Ampliación · API JavaScript con Node.js
 ├── documentacion/
 │   ├── recursos.md
-│   ├── evidencias.md                       # Etapa 1
-│   ├── evidencias-encargo-2-php.md
-│   ├── evidencias-encargo-3-mariadb.md
-│   ├── evidencias-encargo-4-java.md
-│   ├── evidencias-encargo-5-contenedores.md
-│   └── capturas-encargo5/
+│   └── evidencias/
+│       ├── noelia/             #   Evidencias individuales de Noelia (encargos 1 a 5, capturas y uso de IA)
+│       ├── marc/
+│       └── aaron/
 └── README.md
 ```
 

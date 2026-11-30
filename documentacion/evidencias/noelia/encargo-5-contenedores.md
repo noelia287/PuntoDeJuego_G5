@@ -149,16 +149,16 @@ Aquí el error no es "connection refused" como en la instalación nativa. Al par
 
 ## 7. Capturas
 
-Están en `documentacion/capturas-encargo5/`:
+Están en la carpeta [`capturas-encargo5/`](capturas-encargo5/):
 
-1. `01-estatica-8081.png`: portal estático en 8081 con el texto de prueba, se ve que el contenedor lee mis archivos.
-2. `02-portainer-aea2-apache.png`: detalle de `aea2-apache` con la imagen `httpd:2.4` (Apache 2.4.71), el puerto `127.0.0.1:8081 -> 80` y el bind mount.
-3. `03-portainer-containers.png`: los cuatro contenedores del proyecto y Portainer aparte.
-4. `04-portainer-red.png`: red `aea2-contenedores_aplicacion` con web, php, java y db.
-5. `05-portainer-volumen.png`: volumen `aea2-contenedores_dades`. Portainer lista más contenedores, pero solo `db` lo monta, en `/var/lib/mysql`.
-6. `06-portainer-logs-web.png`: logs de `web`. Se ve la línea `GET / 200 1076` y también un `503` de cuando paré `db`.
-7. `07a-java-8082.png` y `07b-php-8081.png`: resultado B guardado desde Java en 8082 y el ranking con Cris 4 en 8081.
-8. `08-persistencia-tras-down-up.png`: 8081 después de `down` y `up -d`, sigue Cris 4.
+1. [`01-estatica-8081.png`](capturas-encargo5/01-estatica-8081.png): portal estático en 8081 con el texto de prueba, se ve que el contenedor lee mis archivos.
+2. [`02-portainer-aea2-apache.png`](capturas-encargo5/02-portainer-aea2-apache.png): detalle de `aea2-apache` con la imagen `httpd:2.4` (Apache 2.4.71), el puerto `127.0.0.1:8081 -> 80` y el bind mount.
+3. [`03-portainer-containers.png`](capturas-encargo5/03-portainer-containers.png): los cuatro contenedores del proyecto y Portainer aparte.
+4. [`04-portainer-red.png`](capturas-encargo5/04-portainer-red.png): red `aea2-contenedores_aplicacion` con web, php, java y db.
+5. [`05-portainer-volumen.png`](capturas-encargo5/05-portainer-volumen.png): volumen `aea2-contenedores_dades`. Portainer lista más contenedores, pero solo `db` lo monta, en `/var/lib/mysql`.
+6. [`06-portainer-logs-web.png`](capturas-encargo5/06-portainer-logs-web.png): logs de `web`. Se ve la línea `GET / 200 1076` y también un `503` de cuando paré `db`.
+7. [`07a-java-8082.png`](capturas-encargo5/07a-java-8082.png) y [`07b-php-8081.png`](capturas-encargo5/07b-php-8081.png): resultado B guardado desde Java en 8082 y el ranking con Cris 4 en 8081.
+8. [`08-persistencia-tras-down-up.png`](capturas-encargo5/08-persistencia-tras-down-up.png): 8081 después de `down` y `up -d`, sigue Cris 4.
 
 ## 8. Fuentes
 
@@ -166,3 +166,7 @@ Están en `documentacion/capturas-encargo5/`:
 - Teoría *04-contenidors*.
 - `05-contenidors.zip`: `compose.yaml`, `.env.example`, Dockerfiles, SQL de inicialización y `tornejos.war`.
 - `intalacionDockerCompose.sh`: instalación de Docker, Compose y Portainer.
+
+## 9. Uso de IA
+
+Las pruebas las hice yo en mi equipo. Usé un asistente de IA (Claude) para que me guiara, me preparara los comandos de prueba, revisara mis resultados y me ayudara a redactar esta evidencia. El detalle y el prompt están en [uso-ia.md](uso-ia.md).

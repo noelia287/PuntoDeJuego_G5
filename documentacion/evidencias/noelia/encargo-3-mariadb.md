@@ -111,3 +111,7 @@ Paré MariaDB y `/bdd/` empezó a dar 503 con el mensaje "No se puede consultar 
 - `03-bdd.zip`: prototipo del portal PHP y modelo de datos.
 - `puntodejuego-sql-inicial.md`: SQL de creación y carga de la base.
 - `MODEL-DADES.md`: modelo de datos.
+
+## 9. Uso de IA
+
+Las pruebas las hice yo en mi equipo. Usé un asistente de IA (Claude) para que me guiara, me preparara los comandos de prueba, revisara mis resultados y me ayudara a redactar esta evidencia. El detalle y el prompt están en [uso-ia.md](uso-ia.md).

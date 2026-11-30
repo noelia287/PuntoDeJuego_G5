@@ -108,3 +108,7 @@ Con `sudo systemctl start mariadb` Tomcat y PHP volvieron a dar 200 sin reinicia
 - Teoría *07-java-tomcat*.
 - `04-java.zip`: `tornejos.war`, fuentes, requisitos y ejemplo de `tornejos.xml`.
 - `README.md` del proyecto 04-java.
+
+## 8. Uso de IA
+
+Las pruebas las hice yo en mi equipo. Usé un asistente de IA (Claude) para que me guiara, me preparara los comandos de prueba, revisara mis resultados y me ayudara a redactar esta evidencia. El detalle y el prompt están en [uso-ia.md](uso-ia.md).

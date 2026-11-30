@@ -93,3 +93,7 @@ Con `sudo systemctl start php8.3-fpm` volvió a dar 200. Este 503 lo genera Apac
 - Material de clase AEA2: https://avazquezfpinf.github.io/daw2_0614/AEA2/index.html
 - Teoría *05-apache-php*.
 - Enunciado del encargo 2.
+
+## 8. Uso de IA
+
+Las pruebas las hice yo en mi equipo. Usé un asistente de IA (Claude) para que me guiara, me preparara los comandos de prueba, revisara mis resultados y me ayudara a redactar esta evidencia. El detalle y el prompt están en [uso-ia.md](uso-ia.md).

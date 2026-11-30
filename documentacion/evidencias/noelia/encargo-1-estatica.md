@@ -87,3 +87,7 @@ Con la ruta inexistente Apache responde 404 porque el archivo no está en `/var/
 - Material de clase AEA2: https://avazquezfpinf.github.io/daw2_0614/AEA2/index.html
 - Teoría *01-arquitectures* y *03-http*.
 - `01-estatic.zip`: plantilla del portal estático.
+
+## 7. Uso de IA
+
+Actualicé esta evidencia con ayuda de un asistente de IA (Claude), con los datos actuales de mi equipo. El detalle y el prompt están en [uso-ia.md](uso-ia.md).
