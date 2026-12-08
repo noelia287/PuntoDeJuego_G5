@@ -27,7 +27,7 @@ Cada integrante documenta su despliegue en su propia carpeta dentro de `document
 | Integrante | Carpeta | Encargos |
 |---|---|---|
 | Noelia Gonzalez | [documentacion/evidencias/noelia/](documentacion/evidencias/noelia/) | [1](documentacion/evidencias/noelia/encargo-1-estatica.md) · [2](documentacion/evidencias/noelia/encargo-2-php.md) · [3](documentacion/evidencias/noelia/encargo-3-mariadb.md) · [4](documentacion/evidencias/noelia/encargo-4-java.md) · [5](documentacion/evidencias/noelia/encargo-5-contenedores.md) · [Uso de IA](documentacion/evidencias/noelia/uso-ia.md) |
-| Marc Cirio | `documentacion/evidencias/marc/` | Pendiente de añadir |
+| Marc Cirio | [documentacion/evidencias/marc/](documentacion/evidencias/marc/) | [1](documentacion/evidencias/marc/encargo-1-estatica.md) · [2](documentacion/evidencias/marc/encargo-2-php.md) · [3](documentacion/evidencias/marc/encargo-3-mariadb.md) · [4](documentacion/evidencias/marc/encargo-4-java.md) · [5](documentacion/evidencias/marc/encargo-5-contenedores.md) · [Uso de IA](documentacion/evidencias/marc/uso-ia.md) |
 | Aaron | `documentacion/evidencias/aaron/` | Pendiente de añadir |
 
 ## Arquitectura
