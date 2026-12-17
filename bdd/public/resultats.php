@@ -31,11 +31,11 @@ try {
 </head>
 <body>
 <nav>
-<a href="/index.html">Inicio</a>
-<a href="/portal/activitats.html">Actividades</a>
-<a href="/portal/torneig.html">Torneo</a>
-<a href="/portal/PHP/index.php">Actividades Dinamico</a>
-<a href="/bdd/">Base de datos</a>
+<a href="../../index.html">Inicio</a>
+<a href="../../portal/activitats.html">Actividades</a>
+<a href="../../portal/torneig.html">Torneo</a>
+<a href="../../portal/PHP/index.php">Actividades Dinamico</a>
+<a href="index.php">Base de datos</a>
 <a href="http://127.0.0.1:8080/tornejos/">Gestión de torneos</a>
 </nav>
 <main>
